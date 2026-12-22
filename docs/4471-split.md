@@ -1,6 +1,6 @@
 # #4471 · three problems, not one
 
-*Status: proposed · Owner: support desk · Reviewed: 2026-12-22 · Signed: michalbrodniak*
+*Status: proposed · Owner: support desk · Reviewed: 2026-12-22 · Signed: v1.eyJzdWIiOiI4MTY3IiwiYXVkIjoiY2hhbGxlbmdlOndoYXQtaXQtc2hvd3MiLCJpYXQiOjE3OTc5ODA3MTUsImV4cCI6MTc5ODA2NzExNX0.39ZCt-VRpcuj2Co9sjVoqy3iT8PIiLHtFIYP77nMUaU*
 
 Ticket #4471 merged 412 reports into one issue. Read by cause, they are three problems.
 
